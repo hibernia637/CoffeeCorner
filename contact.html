@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CoffeeCorner: coffee, food and a friendly place to study, near campus.">
+    <title>Contact | CoffeeCorner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a href="index.html" class="brand">Coffee<span>Corner</span></a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <nav aria-label="Main navigation"><ul class="nav-links" id="nav-list"><li><a href="index.html">Home</a></li><li><a href="coffee-menu.html">Coffee Menu</a></li><li><a href="food-menu.html">Food Menu</a></li><li><a href="order.html">Pre-order</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+    </div>
+</header>
+<main id="main">
+<section class="page-title"><div class="wrap"><h1>Contact and opening hours</h1><p class="open-status pill"></p></div></section>
+<section class="section"><div class="wrap two-col">
+<div><h2>Opening hours</h2>
+<div class="table-wrap"><table><caption>Weekly opening hours</caption>
+<thead><tr><th scope="col">Day</th><th scope="col">Hours</th></tr></thead>
+<tbody><tr data-days="1,2,3,4,5"><th scope="row">Monday to Friday</th><td>7:00 am to 7:00 pm</td></tr><tr data-days="6"><th scope="row">Saturday</th><td>8:00 am to 6:00 pm</td></tr><tr data-days="0"><th scope="row">Sunday</th><td>9:00 am to 4:00 pm</td></tr></tbody></table></div>
+<h2>Find us</h2><ul class="plain-list"><li>Address: 123 Main Street, Your Town</li><li>Phone: (555) 010-1234</li><li>Email: hello@coffeecorner.example</li></ul></div>
+<div><h2>Send a message</h2>
+<form id="contact-form" action="#" method="post" class="panel">
+<div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" required autocomplete="name"></div>
+<div class="field"><label for="email">Email address</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+<div class="field"><label for="topic">Topic</label><select id="topic" name="topic" required><option value="">Choose a topic</option><option>General question</option><option>Feedback</option><option>Events and bookings</option></select></div>
+<div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10"></textarea></div>
+<button type="submit" class="button">Send message</button><p id="form-status" class="form-status" role="status"></p></form></div>
+</div></section>
+<section class="section alt"><div class="wrap narrow"><h2>Frequently asked questions</h2>
+<details><summary>Do you have Wi-Fi and sockets?</summary><p>Yes, free Wi-Fi and plenty of sockets along the back wall.</p></details>
+<details><summary>Do you offer dairy-free milk?</summary><p>Oat, almond and soy milk are available at no extra charge.</p></details>
+<details><summary>Is there a student discount?</summary><p>Show a valid student ID at the counter for 10% off.</p></details>
+<details><summary>Can I book the space for an event?</summary><p>Use the contact form and choose "Events and bookings".</p></details></div></section>
+</main>
+<footer class="site-footer">
+    <div class="wrap footer-grid">
+        <div><p class="brand">Coffee<span>Corner</span></p><p>Coffee, baking and a good place to study. Made fresh, close to campus.</p></div>
+        <div><h2>Explore</h2><ul class="plain-list"><li><a href="index.html">Home</a></li><li><a href="coffee-menu.html">Coffee Menu</a></li><li><a href="food-menu.html">Food Menu</a></li><li><a href="order.html">Pre-order</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h2>Visit</h2><ul class="plain-list"><li>123 Main Street, Your Town</li><li>(555) 010-1234</li><li><span class="open-status"></span></li></ul></div>
+    </div>
+    <div class="wrap"><p class="copy">&copy; 2026 CoffeeCorner. All rights reserved.</p></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
